@@ -2744,6 +2744,28 @@
 		)
 		(uuid f34454cc-09df-466f-93b4-d17edb87d9f4)
 	)
+	(text "NEEDS USB PORT"
+		(exclude_from_sim no)
+		(at 170.942 138.176 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(color 255 0 9 1)
+			)
+		)
+		(uuid "31533dfc-b9c6-4b2d-8b6f-e1f9bebac8d0")
+	)
+	(text "NEEDS AUTO RESET CIRCUIT"
+		(exclude_from_sim no)
+		(at 194.818 149.86 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(color 255 0 30 1)
+			)
+		)
+		(uuid "e0545fd0-a641-4edb-a473-fcd1dfc40bb3")
+	)
 	(junction
 		(at 111.76 158.75)
 		(diameter 0)
@@ -4770,28 +4792,6 @@
 			)
 		)
 	)
-	(global_label "Happy"
-		(shape input)
-		(at 255.27 33.02 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "63e977e8-ed43-4d31-bda1-59a4b87502e2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 246.5397 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "MISO"
 		(shape input)
 		(at 228.6 107.95 180)
@@ -4805,28 +4805,6 @@
 		(uuid "6809f668-cc28-4615-8a53-d334977aa81a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 221.0186 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "RST"
-		(shape input)
-		(at 255.27 35.56 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "76006a65-71c8-4483-a807-92aa6a313220")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 248.8377 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4898,6 +4876,50 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Happy"
+		(shape input)
+		(at 255.27 35.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "89924773-75d4-4e99-b494-a65976be422f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.5397 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "RST"
+		(shape input)
+		(at 255.27 33.02 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9274225c-6db3-410e-a09f-5d339aa45320")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.8377 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
