@@ -2705,6 +2705,113 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PovLED:1824543"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5213,6 +5320,12 @@
 		(uuid "010b5535-212e-4785-bb8b-17008cb99186")
 	)
 	(junction
+		(at 158.75 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0303d3ba-9e06-42da-83e8-c8e89a9d886b")
+	)
+	(junction
 		(at 39.37 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5265,6 +5378,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "357a69ac-ffcd-4326-af06-5131f500fdbe")
+	)
+	(junction
+		(at 153.67 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "35ad9e45-3d48-4d23-9949-5ea993432f3f")
 	)
 	(junction
 		(at 204.47 99.06)
@@ -5433,6 +5552,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bd62450c-a0e7-4737-893e-69c8f58a6c1a")
+	)
+	(junction
+		(at 163.83 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be1ea2b0-b5c6-409d-8762-ba683855b6a2")
 	)
 	(junction
 		(at 30.48 52.07)
@@ -6548,6 +6673,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 154.94) (xy 153.67 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54f85f3e-6568-450f-b67d-62f0344e7ad0")
+	)
+	(wire
+		(pts
 			(xy 214.63 110.49) (xy 212.09 110.49)
 		)
 		(stroke
@@ -6585,6 +6720,16 @@
 			(type default)
 		)
 		(uuid "5c020a7a-e4c7-4273-bbe3-0595d2c13729")
+	)
+	(wire
+		(pts
+			(xy 158.75 154.94) (xy 163.83 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c5892b9-7378-457f-b60e-49691e5020c5")
 	)
 	(wire
 		(pts
@@ -6928,6 +7073,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 154.94) (xy 163.83 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "783d2db1-ac92-4b4f-8505-020ed963e84a")
+	)
+	(wire
+		(pts
 			(xy 273.05 135.89) (xy 273.05 139.7)
 		)
 		(stroke
@@ -7055,6 +7210,16 @@
 			(type default)
 		)
 		(uuid "7f8da065-7fcf-4b13-b3c3-38185d7cc07e")
+	)
+	(wire
+		(pts
+			(xy 153.67 153.67) (xy 153.67 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fd3967f-e4d4-440e-bf7b-288dce21472d")
 	)
 	(wire
 		(pts
@@ -7498,6 +7663,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 154.94) (xy 144.78 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a92f632f-deeb-41f9-a775-02a78c1ba6d3")
+	)
+	(wire
+		(pts
 			(xy 165.1 25.4) (xy 165.1 27.94)
 		)
 		(stroke
@@ -7515,6 +7690,16 @@
 			(type default)
 		)
 		(uuid "aa486ec3-7e13-48b2-990c-2e47cd466dca")
+	)
+	(wire
+		(pts
+			(xy 158.75 156.21) (xy 158.75 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adfc22ab-4317-40d1-baf3-5735fbb319f1")
 	)
 	(wire
 		(pts
@@ -7585,6 +7770,16 @@
 			(type default)
 		)
 		(uuid "b3d3879f-4b81-4888-998c-69b4e48bf951")
+	)
+	(wire
+		(pts
+			(xy 172.72 153.67) (xy 172.72 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4361655-c694-4395-97ce-e3bcd489e141")
 	)
 	(wire
 		(pts
@@ -7745,6 +7940,16 @@
 			(type default)
 		)
 		(uuid "bc0d758d-838b-4f19-997c-2e0407b1dfd5")
+	)
+	(wire
+		(pts
+			(xy 163.83 153.67) (xy 163.83 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd99ad71-eb56-41b7-84ce-e2057362a12e")
 	)
 	(wire
 		(pts
@@ -8275,6 +8480,16 @@
 			(type default)
 		)
 		(uuid "eca70bc3-8e1b-4897-ab0d-11850080c476")
+	)
+	(wire
+		(pts
+			(xy 144.78 154.94) (xy 144.78 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecdb6a97-ab24-4cf1-9f91-7432cd8d8199")
 	)
 	(wire
 		(pts
@@ -10295,6 +10510,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 144.78 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "092f4107-2f79-4a4e-b6a3-41cc588ed262")
+		(property "Reference" "H1"
+			(at 147.32 148.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Mnt"
+			(at 147.32 151.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 144.78 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 144.78 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 144.78 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "af15162c-a4a7-482f-bea6-d8c0c89ac66c")
+		)
+		(instances
+			(project ""
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Photo")
 		(at 162.56 177.8 0)
 		(unit 1)
@@ -11469,6 +11751,70 @@
 			(project ""
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 158.75 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1f08724d-bc87-4649-aca4-e199f20a28b8")
+		(property "Reference" "#PWR038"
+			(at 158.75 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 158.877 160.6042 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 158.75 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "baaf7115-ec0b-40bf-be78-cbe6641da460")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -14778,6 +15124,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 172.72 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8cab2ac6-0121-4035-851b-ff53bc8117b3")
+		(property "Reference" "H4"
+			(at 175.26 148.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Mnt"
+			(at 175.26 151.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 172.72 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 172.72 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 172.72 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ba269081-fcc6-405e-a34a-016348a52aea")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 276.86 116.84 0)
 		(unit 1)
@@ -14853,7 +15266,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "934acc9f-0925-4e9e-babe-eac5521130b1")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 54.61 81.2799 0)
 			(effects
 				(font
@@ -14965,7 +15378,7 @@
 		(instances
 			(project "PovLED PCB"
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -16686,6 +17099,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 153.67 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d689330b-6a39-468a-aa0e-06d9877f7b53")
+		(property "Reference" "H2"
+			(at 156.21 148.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Mnt"
+			(at 156.21 151.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 153.67 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 153.67 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 153.67 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cdbd0d01-6700-4c12-b974-a9f07b727f11")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 133.35 177.8 0)
 		(mirror y)
@@ -17166,6 +17646,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 163.83 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec2c26f5-cfd6-4c23-a827-67e52106f9b7")
+		(property "Reference" "H3"
+			(at 166.37 148.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Mnt"
+			(at 166.37 151.1299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 163.83 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 163.83 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 163.83 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dbf46e3a-27e4-4647-abfb-08f45157aa42")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 36.83 52.07 270)
 		(unit 1)
@@ -17242,7 +17789,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f582266c-bfff-4870-bf75-f384f249eb08")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 273.05 40.6399 0)
 			(effects
 				(font
@@ -17354,7 +17901,7 @@
 		(instances
 			(project ""
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)

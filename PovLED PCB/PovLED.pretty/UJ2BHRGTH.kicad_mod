@@ -295,7 +295,7 @@
 		(uuid "36cbd5ac-bd7b-48b8-afaa-462c94aa1222")
 	)
 	(embedded_fonts no)
-	(model "UJ2-B-HR-G-TH.stp"
+	(model "${KIPRJMOD}/COTS/UJ2-B-HR-G-TH.stp"
 		(offset
 			(xyz -1.249999981 -14.68999936 0.6299999858)
 		)
