@@ -2705,7 +2705,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PovLED:1823654"
+		(symbol "PovLED:1824543"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2718,7 +2718,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "1823654"
+			(property "Value" "1824543"
 				(at 15.24 3.81 0)
 				(effects
 					(font
@@ -2727,7 +2727,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "PovLED:1823654"
+			(property "Footprint" "PovLED:1824543"
 				(at 21.59 -94.92 0)
 				(effects
 					(font
@@ -2737,7 +2737,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://mou.sr/4Aq1vvy"
+			(property "Datasheet" "https://mou.sr/3XSl2Hs"
 				(at 21.59 -194.92 0)
 				(effects
 					(font
@@ -2747,7 +2747,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SPT-THR 1,5/ 4-H-3,5 P20 R32 - Printed circuit board terminal, nominal current: 17.5 A, rated voltage (III/2): 160 V, nominal cross section: 1.5 mm<sup>2</sup>, number of potentials: 4, number of rows: 1, number of positions per row: 4, product range: SPT 1,5/..-H-THR, pitch: 3.5 mm, connection method: Push-in spring connection, mounting: THR soldering / wave soldering, conductor/PCB connection direction: 0 , color: black, Pin layout: Linear pinning, Solder pin [P]: 2 mm, number of solder pins per potentia"
+			(property "Description" "Fixed Terminal Blocks SPT-SMD 1,5/ 4-H-3,5 R44"
 				(at 0 11.684 0)
 				(effects
 					(font
@@ -2766,7 +2766,7 @@
 					(hide yes)
 				)
 			)
-			(property "Mouser Part Number" "651-1823654"
+			(property "Mouser Part Number" "651-1824543 "
 				(at 21.59 -494.92 0)
 				(effects
 					(font
@@ -2776,7 +2776,7 @@
 					(hide yes)
 				)
 			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1823654?qs=2WS7V4AoKFp%2FXKkuUmcjng%3D%3D"
+			(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/Phoenix-Contact/1824543?qs=GaJ26EWJkZQ%252BT6XS11%252BqCA%3D%3D"
 				(at 21.59 -594.92 0)
 				(effects
 					(font
@@ -2796,7 +2796,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer_Part_Number" "1823654"
+			(property "Manufacturer_Part_Number" "1824543"
 				(at 21.59 -794.92 0)
 				(effects
 					(font
@@ -2806,7 +2806,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "1823654_0_1"
+			(symbol "1824543_0_1"
 				(polyline
 					(pts
 						(xy 0 2.54) (xy 6.35 2.54)
@@ -2952,7 +2952,7 @@
 					)
 				)
 			)
-			(symbol "1823654_1_1"
+			(symbol "1824543_1_1"
 				(rectangle
 					(start 0 5.08)
 					(end 6.35 -5.08)
@@ -4456,182 +4456,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_SPDT"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "SW"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_SPDT"
-				(at 0 -5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 -7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Switch, single pole double throw"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "SW_SPDT_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.651 0.254) (xy 1.651 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 2.54)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 -2.54)
-					(radius 0.4572)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_SPDT_1_1"
-				(rectangle
-					(start -3.175 3.81)
-					(end 3.175 -3.81)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Switch:SW_SPST"
 			(pin_names
 				(offset 0)
@@ -5299,6 +5123,12 @@
 		(uuid "010b5535-212e-4785-bb8b-17008cb99186")
 	)
 	(junction
+		(at 76.2 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0654b85a-4013-47ec-9311-60ed2ab33fb0")
+	)
+	(junction
 		(at 162.56 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5309,12 +5139,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "145daf54-9060-4417-ad32-65112fa99c25")
-	)
-	(junction
-		(at 76.2 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1b7aa145-e434-4e0c-a703-ed69f820cd5d")
 	)
 	(junction
 		(at 50.8 186.69)
@@ -5365,6 +5189,12 @@
 		(uuid "3a77a5b8-4591-4492-b65f-06dc9362699e")
 	)
 	(junction
+		(at 77.47 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41b30761-2d1d-4c26-82f5-ea70b4716039")
+	)
+	(junction
 		(at 243.84 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5395,16 +5225,16 @@
 		(uuid "5496ede2-6087-4fe2-935a-c4ca53d07568")
 	)
 	(junction
+		(at 77.47 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f9a1694-6101-4cfc-81dd-67392dfa31b0")
+	)
+	(junction
 		(at 186.69 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65f8ddcb-5f03-4344-a0fa-12dfeba6ee5b")
-	)
-	(junction
-		(at 76.2 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6a797c48-cceb-4044-806a-1c6785bfa233")
 	)
 	(junction
 		(at 123.19 181.61)
@@ -5473,16 +5303,22 @@
 		(uuid "946209ee-e061-44dd-95da-b575ba784323")
 	)
 	(junction
+		(at 76.2 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "980d7a80-bfba-4c0a-acff-80bcb14413d2")
+	)
+	(junction
 		(at 261.62 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0a31f8e-0935-425d-a1d0-79e74cedf3f8")
 	)
 	(junction
-		(at 76.2 114.3)
+		(at 77.47 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a6731b51-947a-4268-b123-517a3fd190b0")
+		(uuid "a6b03fe6-1cc5-4222-93eb-01adc85a9cad")
 	)
 	(junction
 		(at 30.48 35.56)
@@ -5551,16 +5387,16 @@
 		(uuid "d468a845-43fb-45d3-9b2c-f8e1bff70b95")
 	)
 	(junction
+		(at 76.2 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d550fdbe-c533-4b91-ba0e-331869b83946")
+	)
+	(junction
 		(at 177.8 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dceca452-4341-4db5-9bc1-5bc6ca5fe848")
-	)
-	(junction
-		(at 76.2 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "decddec9-b7c2-4096-a105-9bdd12118340")
 	)
 	(junction
 		(at 186.69 138.43)
@@ -5609,6 +5445,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f92b09d9-7ce9-48ba-9429-d7cd68ac9091")
+	)
+	(junction
+		(at 76.2 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa045174-a1fb-47ec-9bc1-727309b214ea")
+	)
+	(junction
+		(at 77.47 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa6d64f6-d708-47ac-9145-39252a9a3df0")
 	)
 	(junction
 		(at 45.72 186.69)
@@ -5700,6 +5548,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 113.03) (xy 77.47 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01497cbb-715e-4e09-8ff8-ac76b0d8f8ad")
+	)
+	(wire
+		(pts
 			(xy 129.54 128.27) (xy 130.81 128.27)
 		)
 		(stroke
@@ -5740,6 +5598,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 124.46) (xy 77.47 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0333a307-1c5b-4328-ad93-2f609916bfa6")
+	)
+	(wire
+		(pts
 			(xy 247.65 20.32) (xy 247.65 22.86)
 		)
 		(stroke
@@ -5760,13 +5628,23 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 114.3) (xy 76.2 114.3)
+			(xy 78.74 116.84) (xy 76.2 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "04f7d7fb-43de-4119-9872-52cc9919440c")
+		(uuid "03d748ec-c61e-437c-95cf-2979c86defa1")
+	)
+	(wire
+		(pts
+			(xy 74.93 119.38) (xy 78.74 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "051e09e1-e1ed-4048-ae69-9bef53879db9")
 	)
 	(wire
 		(pts
@@ -5787,6 +5665,16 @@
 			(type default)
 		)
 		(uuid "055bef0f-fa42-4ee7-b7b5-e10106b54d69")
+	)
+	(wire
+		(pts
+			(xy 78.74 128.27) (xy 76.2 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0562976f-ca10-4602-bc4b-537a3d4cf80d")
 	)
 	(wire
 		(pts
@@ -5837,6 +5725,16 @@
 			(type default)
 		)
 		(uuid "07b0bdba-c5ee-4dd4-9810-9bbaac24aaa2")
+	)
+	(wire
+		(pts
+			(xy 77.47 101.6) (xy 77.47 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08395199-891b-4b95-9261-227a1f2c3e7e")
 	)
 	(wire
 		(pts
@@ -5957,16 +5855,6 @@
 			(type default)
 		)
 		(uuid "17181827-da0e-4dbb-b9b7-6661d489b611")
-	)
-	(wire
-		(pts
-			(xy 95.25 111.76) (xy 93.98 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1725f312-d453-459e-91fc-60e57a81ebc0")
 	)
 	(wire
 		(pts
@@ -6190,16 +6078,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 83.82) (xy 76.2 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e871071-e7cb-44c7-be88-dfc560c737cb")
-	)
-	(wire
-		(pts
 			(xy 156.21 38.1) (xy 156.21 40.64)
 		)
 		(stroke
@@ -6227,16 +6105,6 @@
 			(type default)
 		)
 		(uuid "2ff11333-3ed0-4e49-8082-942069a34998")
-	)
-	(wire
-		(pts
-			(xy 83.82 99.06) (xy 76.2 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "300301a0-7eca-4875-91c7-84676674b4c0")
 	)
 	(wire
 		(pts
@@ -6290,6 +6158,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 96.52) (xy 78.74 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "384f6422-a14e-461b-8be9-47dacc750dd6")
+	)
+	(wire
+		(pts
 			(xy 119.38 186.69) (xy 123.19 186.69)
 		)
 		(stroke
@@ -6317,6 +6195,16 @@
 			(type default)
 		)
 		(uuid "39a9317d-0b5a-4de6-87cc-7635b52c826d")
+	)
+	(wire
+		(pts
+			(xy 74.93 107.95) (xy 78.74 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a7cee5d-6b57-4700-b344-b5d574114633")
 	)
 	(wire
 		(pts
@@ -6367,6 +6255,16 @@
 			(type default)
 		)
 		(uuid "3e0a7129-510e-4681-b617-95ca3bf70ece")
+	)
+	(wire
+		(pts
+			(xy 76.2 105.41) (xy 76.2 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f8ceeaa-e52f-4ce1-aace-5c21dffea45b")
 	)
 	(wire
 		(pts
@@ -6450,6 +6348,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 135.89) (xy 77.47 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4833144e-1edf-4ab2-9d5c-f0d10dbfa86f")
+	)
+	(wire
+		(pts
 			(xy 261.62 135.89) (xy 273.05 135.89)
 		)
 		(stroke
@@ -6467,16 +6375,6 @@
 			(type default)
 		)
 		(uuid "4972b452-fdb4-4030-bd9d-a785102a3426")
-	)
-	(wire
-		(pts
-			(xy 95.25 142.24) (xy 93.98 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49e9cbb7-cc41-42fc-9953-6040a53c7010")
 	)
 	(wire
 		(pts
@@ -6570,6 +6468,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 90.17) (xy 77.47 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b47b2ad-aefd-4851-ae12-4a4db00f7635")
+	)
+	(wire
+		(pts
 			(xy 259.08 44.45) (xy 259.08 45.72)
 		)
 		(stroke
@@ -6590,16 +6498,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 83.82) (xy 76.2 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "606e5633-4fb2-4ff4-82ef-b312f236bf80")
-	)
-	(wire
-		(pts
 			(xy 97.79 40.64) (xy 118.11 40.64)
 		)
 		(stroke
@@ -6617,6 +6515,16 @@
 			(type default)
 		)
 		(uuid "620869a2-571a-4242-ae94-9f9abf22e46e")
+	)
+	(wire
+		(pts
+			(xy 74.93 121.92) (xy 78.74 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6227c6e7-3d57-4da1-807a-8ca195bdd0b1")
 	)
 	(wire
 		(pts
@@ -6647,6 +6555,16 @@
 			(type default)
 		)
 		(uuid "64cd661d-aa17-49b1-b433-b0e4f643cfb8")
+	)
+	(wire
+		(pts
+			(xy 78.74 101.6) (xy 77.47 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65aea768-85ed-4e1d-a08c-00257dd8b380")
 	)
 	(wire
 		(pts
@@ -6797,16 +6715,6 @@
 			(type default)
 		)
 		(uuid "707472ab-ffb5-4e1e-9115-defcf1d25d57")
-	)
-	(wire
-		(pts
-			(xy 95.25 81.28) (xy 93.98 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70900cc9-fdde-4ba7-8b29-efa71ada0ce7")
 	)
 	(wire
 		(pts
@@ -7060,6 +6968,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 110.49) (xy 78.74 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8100ccc4-20c5-43d9-ac2c-01784011e704")
+	)
+	(wire
+		(pts
 			(xy 35.56 158.75) (xy 35.56 161.29)
 		)
 		(stroke
@@ -7077,6 +6995,16 @@
 			(type default)
 		)
 		(uuid "81888297-c423-486b-b2bb-753eda1a6d8e")
+	)
+	(wire
+		(pts
+			(xy 78.74 90.17) (xy 77.47 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "824d54e8-ce55-4a70-bbd2-1e77a0650cf3")
 	)
 	(wire
 		(pts
@@ -7150,16 +7078,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 116.84) (xy 93.98 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "897e4bfe-d801-4e72-8b32-fb76ba791011")
-	)
-	(wire
-		(pts
 			(xy 228.6 102.87) (xy 232.41 102.87)
 		)
 		(stroke
@@ -7190,26 +7108,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 99.06) (xy 76.2 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d8fd9b4-9af3-4429-93c3-631891d510eb")
-	)
-	(wire
-		(pts
-			(xy 83.82 129.54) (xy 76.2 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e183d97-d8eb-4d2e-9223-fbdfe7f5eb08")
-	)
-	(wire
-		(pts
 			(xy 118.11 38.1) (xy 115.57 38.1)
 		)
 		(stroke
@@ -7217,16 +7115,6 @@
 			(type default)
 		)
 		(uuid "8e4bd9ee-4316-40f0-a657-c58eafc27e50")
-	)
-	(wire
-		(pts
-			(xy 95.25 86.36) (xy 93.98 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f662661-960d-4dba-87b6-823ce866be75")
 	)
 	(wire
 		(pts
@@ -7260,13 +7148,13 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 129.54) (xy 76.2 144.78)
+			(xy 76.2 82.55) (xy 76.2 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "92a36670-e0b2-40d3-bb39-8ae5f3b7b513")
+		(uuid "930d5999-cd35-4778-8e79-2065924868fd")
 	)
 	(wire
 		(pts
@@ -7337,16 +7225,6 @@
 			(type default)
 		)
 		(uuid "9939569f-f93e-4c05-81c5-3fbf8beb5f49")
-	)
-	(wire
-		(pts
-			(xy 76.2 114.3) (xy 76.2 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a61d0ab-f112-4ec8-b7fa-0733ddd7660d")
 	)
 	(wire
 		(pts
@@ -7430,6 +7308,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 105.41) (xy 76.2 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a26fcf2c-45a7-49d9-aa44-2e1453cbd558")
+	)
+	(wire
+		(pts
 			(xy 255.27 43.18) (xy 256.54 43.18)
 		)
 		(stroke
@@ -7510,6 +7398,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 82.55) (xy 78.74 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa486ec3-7e13-48b2-990c-2e47cd466dca")
+	)
+	(wire
+		(pts
 			(xy 232.41 43.18) (xy 234.95 43.18)
 		)
 		(stroke
@@ -7530,13 +7428,13 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 101.6) (xy 93.98 101.6)
+			(xy 74.93 87.63) (xy 78.74 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "af35c912-3582-45e0-8c1f-c1c003f175c4")
+		(uuid "b00e686b-6037-4618-9ff1-236f459489ac")
 	)
 	(wire
 		(pts
@@ -7580,26 +7478,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 132.08) (xy 93.98 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b40e70ea-8d1a-4fad-af8a-d1cee1d5cf96")
-	)
-	(wire
-		(pts
-			(xy 83.82 144.78) (xy 76.2 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b478a12e-6d65-4243-8dec-e76b82fc24e2")
-	)
-	(wire
-		(pts
 			(xy 88.9 38.1) (xy 88.9 40.64)
 		)
 		(stroke
@@ -7607,16 +7485,6 @@
 			(type default)
 		)
 		(uuid "b4b2945a-6bf3-4909-bfeb-dd6b155fa776")
-	)
-	(wire
-		(pts
-			(xy 95.25 127) (xy 93.98 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5c0213f-cd9e-44a9-889f-632b1e3682db")
 	)
 	(wire
 		(pts
@@ -7657,6 +7525,16 @@
 			(type default)
 		)
 		(uuid "b74535d2-9e4a-4575-90ff-d7875f112f15")
+	)
+	(wire
+		(pts
+			(xy 76.2 81.28) (xy 76.2 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b87b5daf-dffa-445e-88ba-da997a010854")
 	)
 	(wire
 		(pts
@@ -7780,6 +7658,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 85.09) (xy 78.74 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be0968b8-688b-4113-93a0-8da72aac5589")
+	)
+	(wire
+		(pts
 			(xy 275.59 115.57) (xy 276.86 115.57)
 		)
 		(stroke
@@ -7837,6 +7725,16 @@
 			(type default)
 		)
 		(uuid "c3e68e76-9dcf-4bcd-9385-23e15a7418ab")
+	)
+	(wire
+		(pts
+			(xy 78.74 124.46) (xy 77.47 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5256898-118a-4920-a8ca-032e887944be")
 	)
 	(wire
 		(pts
@@ -7920,6 +7818,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 113.03) (xy 77.47 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb40d535-c027-4c19-bac1-c18b1e7eb616")
+	)
+	(wire
+		(pts
 			(xy 177.8 26.67) (xy 177.8 50.8)
 		)
 		(stroke
@@ -7970,6 +7878,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 133.35) (xy 78.74 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d51c29e9-1157-458b-ab63-4d47c7e813f1")
+	)
+	(wire
+		(pts
 			(xy 30.48 53.34) (xy 30.48 50.8)
 		)
 		(stroke
@@ -7987,6 +7905,16 @@
 			(type default)
 		)
 		(uuid "d534ba60-7201-432c-8dbe-e967dff67a74")
+	)
+	(wire
+		(pts
+			(xy 78.74 93.98) (xy 76.2 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d53d1426-73df-4c37-9f43-6c28bb9e574e")
 	)
 	(wire
 		(pts
@@ -8027,6 +7955,16 @@
 			(type default)
 		)
 		(uuid "d87931b6-ca57-4db3-97d5-ef9eb6a56209")
+	)
+	(wire
+		(pts
+			(xy 77.47 135.89) (xy 78.74 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d88b5208-8bf0-4b36-a696-4fcda1299197")
 	)
 	(wire
 		(pts
@@ -8120,13 +8058,13 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 147.32) (xy 93.98 147.32)
+			(xy 76.2 116.84) (xy 76.2 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e4ed6fdd-e544-4b37-a798-ac6d0dbc1893")
+		(uuid "e4ed348c-8300-47ab-9faa-059b79b5247a")
 	)
 	(wire
 		(pts
@@ -8137,6 +8075,16 @@
 			(type default)
 		)
 		(uuid "e72154f5-a249-4742-b3dc-a1cb779d6f0f")
+	)
+	(wire
+		(pts
+			(xy 76.2 93.98) (xy 76.2 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7fcc0e6-0e88-4e71-b6a6-bbb44503e776")
 	)
 	(wire
 		(pts
@@ -8220,16 +8168,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 144.78) (xy 76.2 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef200962-51e8-4f7b-af5d-ce33e5c21190")
-	)
-	(wire
-		(pts
 			(xy 219.71 92.71) (xy 219.71 95.25)
 		)
 		(stroke
@@ -8277,6 +8215,16 @@
 			(type default)
 		)
 		(uuid "f578af4a-d081-481b-a712-d360a5c00198")
+	)
+	(wire
+		(pts
+			(xy 74.93 130.81) (xy 78.74 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5ad83e6-ab8b-4fd4-9167-1d0468384e86")
 	)
 	(wire
 		(pts
@@ -8340,6 +8288,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 99.06) (xy 78.74 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbdf8a6e-5c8d-4d00-8c00-41bdeb6f84f3")
+	)
+	(wire
+		(pts
 			(xy 165.1 50.8) (xy 165.1 46.99)
 		)
 		(stroke
@@ -8347,16 +8305,6 @@
 			(type default)
 		)
 		(uuid "fc2b7a61-0f9e-46b3-aad4-9dee93fb8e7b")
-	)
-	(wire
-		(pts
-			(xy 95.25 96.52) (xy 93.98 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc480678-32a1-4942-bdfa-c0741e99c0fc")
 	)
 	(wire
 		(pts
@@ -8476,6 +8424,50 @@
 			)
 		)
 	)
+	(global_label "Color_B"
+		(shape input)
+		(at 74.93 110.49 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "11ab13c8-d958-4c32-b499-f0e439f1330b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.6878 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Bright_B"
+		(shape input)
+		(at 74.93 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1357aa15-0707-4306-b6be-e89221bedd25")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.0225 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "EN"
 		(shape input)
 		(at 138.43 181.61 0)
@@ -8542,6 +8534,50 @@
 			)
 		)
 	)
+	(global_label "Image_PB"
+		(shape input)
+		(at 74.93 119.38 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2303b881-76b5-447e-b1ab-a7a2d989c925")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.7525 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Image_B"
+		(shape input)
+		(at 74.93 87.63 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2557b641-ea4b-4234-8476-b2f3d976acf2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.0225 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "Image_B"
 		(shape input)
 		(at 30.48 53.34 270)
@@ -8577,6 +8613,28 @@
 		(uuid "2662dba7-e9c9-48a1-9f7d-4d2805810e17")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 124.0753 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Color_A"
+		(shape input)
+		(at 74.93 107.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "26c97cd0-dd7b-42c5-b74b-d20d96a7e595")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.8692 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8740,24 +8798,24 @@
 			)
 		)
 	)
-	(global_label "Color_PB"
+	(global_label "LastSwitch"
 		(shape input)
-		(at 95.25 142.24 0)
+		(at 74.93 133.35 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "4829e2f2-4fb6-4faf-b92b-a304a59b6689")
+		(uuid "4c4cda04-a634-47c7-8868-4795073c25c7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.7622 142.24 0)
+			(at 61.9058 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -8872,24 +8930,24 @@
 			)
 		)
 	)
-	(global_label "Image_B"
+	(global_label "Bright_PB"
 		(shape input)
-		(at 95.25 86.36 0)
+		(at 74.93 121.92 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "6fbf752c-546c-459e-b8cd-cbe768847bf0")
+		(uuid "70f326af-19c7-4201-b81b-7f4e8a3584f9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.1575 86.36 0)
+			(at 62.7525 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -8918,44 +8976,22 @@
 	)
 	(global_label "Image_A"
 		(shape input)
-		(at 95.25 81.28 0)
+		(at 74.93 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "77f2454a-e940-43e8-97dd-1d4fe551ea21")
+		(uuid "7666cea0-0391-49cd-996a-76709714c01c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.9761 81.28 0)
+			(at 64.2039 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "LastSwitch"
-		(shape input)
-		(at 95.25 147.32 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7ab61dfd-1d5f-4473-86e4-485c022c68eb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 108.2742 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -8978,28 +9014,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Image_PB"
-		(shape input)
-		(at 95.25 127 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8205e8d6-7096-4664-95ba-2b29aebd8731")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 107.4275 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 				(hide yes)
 			)
 		)
@@ -9044,50 +9058,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Bright_B"
-		(shape input)
-		(at 95.25 101.6 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "84528aab-bce7-4c1b-805e-157f0499a993")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.1575 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Bright_A"
-		(shape input)
-		(at 95.25 96.52 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "930c737e-8bd5-45aa-8172-3384b5341509")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.9761 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 				(hide yes)
 			)
 		)
@@ -9149,28 +9119,6 @@
 		(uuid "9f40a7b7-599e-47bd-beea-63d0c648195b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 165.1 14.0692 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Color_A"
-		(shape input)
-		(at 95.25 111.76 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a0e04511-b119-4ea4-aa5a-ec44fe839b3a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.3108 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9334,46 +9282,24 @@
 			)
 		)
 	)
-	(global_label "Color_B"
+	(global_label "Bright_A"
 		(shape input)
-		(at 95.25 116.84 0)
+		(at 74.93 96.52 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "bb833e5b-448b-4b29-bc16-168c9779068a")
+		(uuid "c176a6a1-2e24-4398-bc9a-8c2d6f2bb90d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.4922 116.84 0)
+			(at 64.2039 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "Bright_PB"
-		(shape input)
-		(at 95.25 132.08 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bdf70ffa-7401-4df5-b8ba-00a44f05ebc2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 107.4275 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -9484,6 +9410,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Color_PB"
+		(shape input)
+		(at 74.93 130.81 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ed66f8ce-c0c3-429c-b816-2be9df3e4bdc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.4178 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -10221,95 +10169,6 @@
 			(project "PovLED PCB"
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
 					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 88.9 129.54 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0a327670-6293-468c-b5e8-ae11f05a14c6")
-		(property "Reference" "SW9"
-			(at 88.9 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "(on)-off-(on)"
-			(at 88.9 123.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://mou.sr/4AuoLZp"
-			(at 88.9 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Switch, single pole double throw"
-			(at 88.9 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "C&K Switches"
-			(at 88.9 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "7105MYZQE"
-			(at 88.9 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "cc7f88cd-2ce2-4b8f-b4fa-d2191aa06408")
-		)
-		(pin "2"
-			(uuid "2b5b8bf3-25f3-4533-89b6-195d8bfef6db")
-		)
-		(pin "1"
-			(uuid "aef1cb3e-b302-4bd6-ab95-22f783fa6913")
-		)
-		(instances
-			(project "PovLED PCB"
-				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
-					(reference "SW9")
 					(unit 1)
 				)
 			)
@@ -11298,6 +11157,134 @@
 		)
 	)
 	(symbol
+		(lib_id "PovLED:1824543")
+		(at 83.82 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1c1b4f97-0642-48f7-80d9-e119f8839d91")
+		(property "Reference" "J5"
+			(at 91.44 96.5199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1824543"
+			(at 91.44 99.0599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PovLED:1824543"
+			(at 105.41 192.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://mou.sr/3XSl2Hs"
+			(at 105.41 292.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fixed Terminal Blocks SPT-SMD 1,5/ 4-H-3,5 R44"
+			(at 83.82 86.106 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "7.85"
+			(at 105.41 492.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "651-1824543 "
+			(at 105.41 592.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/Phoenix-Contact/1824543?qs=GaJ26EWJkZQ%252BT6XS11%252BqCA%3D%3D"
+			(at 105.41 692.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Phoenix Contact"
+			(at 105.41 792.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "1824543"
+			(at 105.41 892.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "d42b2162-e862-4299-b99c-a6094cb5cf3c")
+		)
+		(pin "4"
+			(uuid "5c9d0bed-9c70-47c9-8f07-6654fcec3ce6")
+		)
+		(pin "1"
+			(uuid "fb37fe27-e9f9-4494-ae08-e7442da650ce")
+		)
+		(pin "2"
+			(uuid "fd8e2b07-59db-4f2d-b870-520623a390cd")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 30.48 31.75 0)
 		(unit 1)
@@ -11947,6 +11934,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 76.2 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b21918e-d393-4448-9adc-bbabe99773b9")
+		(property "Reference" "#PWR037"
+			(at 76.2 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 76.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 76.2 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f5e84648-2fb2-4f94-b93a-8a6b80bc553b")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 261.62 142.24 180)
 		(unit 1)
@@ -12237,95 +12290,6 @@
 			(project "PovLED PCB"
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
 					(reference "D14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 88.9 144.78 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3a4924b8-7242-4e4e-bad9-2ec0c0cb8189")
-		(property "Reference" "SW10"
-			(at 88.9 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "(on)-off-(on)"
-			(at 88.9 138.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://mou.sr/4AuoLZp"
-			(at 88.9 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Switch, single pole double throw"
-			(at 88.9 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "C&K Switches"
-			(at 88.9 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "7105MYZQE"
-			(at 88.9 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "c7173f02-df55-4236-883f-3403d5bdbd05")
-		)
-		(pin "2"
-			(uuid "572c23f3-3afe-43af-9b76-8256025ba239")
-		)
-		(pin "1"
-			(uuid "36445e7a-b816-4e42-b27d-073018a5216f")
-		)
-		(instances
-			(project "PovLED PCB"
-				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
-					(reference "SW10")
 					(unit 1)
 				)
 			)
@@ -12914,184 +12878,6 @@
 			(project "PovLED PCB"
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 88.9 99.06 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5011224d-7d57-4e47-86fc-7561efd4dc64")
-		(property "Reference" "SW7"
-			(at 88.9 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "(on)-off-(on)"
-			(at 88.9 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://mou.sr/4AuoLZp"
-			(at 88.9 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Switch, single pole double throw"
-			(at 88.9 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "C&K Switches"
-			(at 88.9 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "7105MYZQE"
-			(at 88.9 99.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "1d950a64-ae4a-48ae-897b-af20e700aa11")
-		)
-		(pin "2"
-			(uuid "19db4221-d5ea-4183-b657-17db73a3adfa")
-		)
-		(pin "1"
-			(uuid "86a26a28-e02f-4023-82d4-728d2648cc81")
-		)
-		(instances
-			(project "PovLED PCB"
-				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
-					(reference "SW7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 88.9 83.82 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "537a9741-a425-40a8-b41e-2904bf2d4934")
-		(property "Reference" "SW6"
-			(at 88.9 74.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "(on)-off-(on)"
-			(at 88.9 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://mou.sr/4AuoLZp"
-			(at 88.9 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Switch, single pole double throw"
-			(at 88.9 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "C&K Switches"
-			(at 88.9 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "7105MYZQE"
-			(at 88.9 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "59e2eb37-3b85-4362-8800-924cae5b4438")
-		)
-		(pin "2"
-			(uuid "d29139c8-bbff-4b12-810d-050906273a0a")
-		)
-		(pin "1"
-			(uuid "56bb460a-df4c-4603-b209-2311a8797839")
-		)
-		(instances
-			(project ""
-				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
-					(reference "SW6")
 					(unit 1)
 				)
 			)
@@ -14938,17 +14724,17 @@
 		)
 	)
 	(symbol
-		(lib_id "PovLED:1823654")
-		(at 265.43 40.64 0)
+		(lib_id "PovLED:1824543")
+		(at 83.82 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9331b732-54a5-4b93-b81c-27ccd9a70856")
+		(uuid "934acc9f-0925-4e9e-babe-eac5521130b1")
 		(property "Reference" "J3"
-			(at 273.05 39.3699 0)
+			(at 91.44 85.0899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14956,8 +14742,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1823654"
-			(at 273.05 41.9099 0)
+		(property "Value" "1824543"
+			(at 91.44 87.6299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14965,8 +14751,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PovLED:1823654"
-			(at 287.02 135.56 0)
+		(property "Footprint" "PovLED:1824543"
+			(at 105.41 181.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14975,8 +14761,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://mou.sr/4Aq1vvy"
-			(at 287.02 235.56 0)
+		(property "Datasheet" "https://mou.sr/3XSl2Hs"
+			(at 105.41 281.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14985,8 +14771,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SPT-THR 1,5/ 4-H-3,5 P20 R32 - Printed circuit board terminal, nominal current: 17.5 A, rated voltage (III/2): 160 V, nominal cross section: 1.5 mm<sup>2</sup>, number of potentials: 4, number of rows: 1, number of positions per row: 4, product range: SPT 1,5/..-H-THR, pitch: 3.5 mm, connection method: Push-in spring connection, mounting: THR soldering / wave soldering, conductor/PCB connection direction: 0 , color: black, Pin layout: Linear pinning, Solder pin [P]: 2 mm, number of solder pins per potentia"
-			(at 265.43 28.956 0)
+		(property "Description" "Fixed Terminal Blocks SPT-SMD 1,5/ 4-H-3,5 R44"
+			(at 83.82 74.676 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14995,7 +14781,7 @@
 			)
 		)
 		(property "Height" "7.85"
-			(at 287.02 435.56 0)
+			(at 105.41 481.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15004,8 +14790,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Part Number" "651-1823654"
-			(at 287.02 535.56 0)
+		(property "Mouser Part Number" "651-1824543 "
+			(at 105.41 581.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15014,8 +14800,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1823654?qs=2WS7V4AoKFp%2FXKkuUmcjng%3D%3D"
-			(at 287.02 635.56 0)
+		(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/Phoenix-Contact/1824543?qs=GaJ26EWJkZQ%252BT6XS11%252BqCA%3D%3D"
+			(at 105.41 681.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15025,7 +14811,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Phoenix Contact"
-			(at 287.02 735.56 0)
+			(at 105.41 781.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15034,8 +14820,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "1823654"
-			(at 287.02 835.56 0)
+		(property "Manufacturer_Part_Number" "1824543"
+			(at 105.41 881.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15043,21 +14829,21 @@
 				(justify left top)
 				(hide yes)
 			)
-		)
-		(pin "1"
-			(uuid "9a6c0d1a-52b9-4f48-a891-f1343b010e46")
-		)
-		(pin "4"
-			(uuid "34e12c6e-f31a-44de-b361-dd8b9ce87977")
-		)
-		(pin "2"
-			(uuid "120fca2b-71f7-4333-a7a1-c1c12319b8d5")
 		)
 		(pin "3"
-			(uuid "6d572298-7a5c-45dd-b3f5-f3f18169673a")
+			(uuid "81c8000b-5900-4051-886f-662cb97ef443")
+		)
+		(pin "4"
+			(uuid "e402a3ad-e5aa-4826-bb63-8f1ce0f6d4d1")
+		)
+		(pin "1"
+			(uuid "fcd13ea8-d9eb-476d-919e-9281fb27430a")
+		)
+		(pin "2"
+			(uuid "60999e0c-495e-400e-962a-c8d2f9916a0a")
 		)
 		(instances
-			(project ""
+			(project "PovLED PCB"
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
 					(reference "J3")
 					(unit 1)
@@ -15130,95 +14916,6 @@
 			(project "PovLED PCB"
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
 					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPDT")
-		(at 88.9 114.3 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9a059501-af0e-45f0-9f75-448db2e43ae8")
-		(property "Reference" "SW8"
-			(at 88.9 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "(on)-off-(on)"
-			(at 88.9 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://mou.sr/4AuoLZp"
-			(at 88.9 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Switch, single pole double throw"
-			(at 88.9 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "C&K Switches"
-			(at 88.9 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "7105MYZQE"
-			(at 88.9 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "5a255468-71ae-4c07-834a-64f790e338e0")
-		)
-		(pin "2"
-			(uuid "31e8eecb-2c0c-49eb-89d9-7cadde87f6ea")
-		)
-		(pin "1"
-			(uuid "2e93133f-b8ee-46b6-8615-bea124cacbf6")
-		)
-		(instances
-			(project "PovLED PCB"
-				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
-					(reference "SW8")
 					(unit 1)
 				)
 			)
@@ -15488,7 +15185,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 76.2 147.32 0)
+		(at 77.47 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15497,7 +15194,7 @@
 		(fields_autoplaced yes)
 		(uuid "9dec07e6-4ed2-4147-8992-83e03a175bb5")
 		(property "Reference" "#PWR010"
-			(at 76.2 153.67 0)
+			(at 77.47 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15506,7 +15203,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 76.2 152.4 0)
+			(at 77.47 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15514,7 +15211,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 76.2 147.32 0)
+			(at 77.47 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15523,7 +15220,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 147.32 0)
+			(at 77.47 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15532,7 +15229,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 76.2 147.32 0)
+			(at 77.47 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15685,6 +15382,134 @@
 		)
 	)
 	(symbol
+		(lib_id "PovLED:1824543")
+		(at 83.82 132.08 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b40e5770-fba9-43a2-b951-47100178834b")
+		(property "Reference" "J8"
+			(at 91.44 130.8099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1824543"
+			(at 91.44 133.3499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PovLED:1824543"
+			(at 105.41 227 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://mou.sr/3XSl2Hs"
+			(at 105.41 327 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fixed Terminal Blocks SPT-SMD 1,5/ 4-H-3,5 R44"
+			(at 83.82 120.396 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "7.85"
+			(at 105.41 527 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "651-1824543 "
+			(at 105.41 627 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/Phoenix-Contact/1824543?qs=GaJ26EWJkZQ%252BT6XS11%252BqCA%3D%3D"
+			(at 105.41 727 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Phoenix Contact"
+			(at 105.41 827 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "1824543"
+			(at 105.41 927 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "59f9b6a1-ccf8-4c5d-9958-9e367fb3f18d")
+		)
+		(pin "4"
+			(uuid "6ebee7ea-13d4-4f90-a110-1458c9e309d6")
+		)
+		(pin "1"
+			(uuid "2907fb87-0f2b-447e-8d23-309d3ee9bbbc")
+		)
+		(pin "2"
+			(uuid "b5c1094e-d64d-4da5-9477-409379321ed5")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 115.57 41.91 0)
 		(unit 1)
@@ -15745,6 +15570,134 @@
 			(project "PovLED PCB"
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PovLED:1824543")
+		(at 83.82 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b49973a6-b643-47af-997b-b0e2f58af50b")
+		(property "Reference" "J6"
+			(at 91.44 107.9499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1824543"
+			(at 91.44 110.4899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PovLED:1824543"
+			(at 105.41 204.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://mou.sr/3XSl2Hs"
+			(at 105.41 304.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fixed Terminal Blocks SPT-SMD 1,5/ 4-H-3,5 R44"
+			(at 83.82 97.536 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "7.85"
+			(at 105.41 504.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "651-1824543 "
+			(at 105.41 604.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/Phoenix-Contact/1824543?qs=GaJ26EWJkZQ%252BT6XS11%252BqCA%3D%3D"
+			(at 105.41 704.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Phoenix Contact"
+			(at 105.41 804.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "1824543"
+			(at 105.41 904.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "41a97e90-0e4d-4432-9a9d-a72f852b5395")
+		)
+		(pin "4"
+			(uuid "b867ea3c-8c25-476b-9d1c-03b2e30c2916")
+		)
+		(pin "1"
+			(uuid "e5f99c0e-69ff-4cfd-adc1-a2991c7f4d4a")
+		)
+		(pin "2"
+			(uuid "7c00d7c8-3cba-484b-8345-cb803602a362")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -17154,6 +17107,262 @@
 			(project ""
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PovLED:1824543")
+		(at 265.43 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f582266c-bfff-4870-bf75-f384f249eb08")
+		(property "Reference" "J4"
+			(at 273.05 39.3699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1824543"
+			(at 273.05 41.9099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PovLED:1824543"
+			(at 287.02 135.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://mou.sr/3XSl2Hs"
+			(at 287.02 235.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fixed Terminal Blocks SPT-SMD 1,5/ 4-H-3,5 R44"
+			(at 265.43 28.956 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "7.85"
+			(at 287.02 435.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "651-1824543 "
+			(at 287.02 535.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/Phoenix-Contact/1824543?qs=GaJ26EWJkZQ%252BT6XS11%252BqCA%3D%3D"
+			(at 287.02 635.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Phoenix Contact"
+			(at 287.02 735.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "1824543"
+			(at 287.02 835.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "7e9845d8-9abe-46a9-89d4-58aeed11156c")
+		)
+		(pin "4"
+			(uuid "cae0dbea-672c-41e6-83d4-8e119c31b103")
+		)
+		(pin "1"
+			(uuid "ca800231-6217-4cbb-9d17-ab13c344feb3")
+		)
+		(pin "2"
+			(uuid "e5764877-b8bc-48e4-ae23-eb74a7ced8bb")
+		)
+		(instances
+			(project ""
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PovLED:1824543")
+		(at 83.82 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f62dd97e-60b7-40c7-aa52-7a7d742c0e72")
+		(property "Reference" "J7"
+			(at 91.44 119.3799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1824543"
+			(at 91.44 121.9199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "PovLED:1824543"
+			(at 105.41 215.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://mou.sr/3XSl2Hs"
+			(at 105.41 315.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fixed Terminal Blocks SPT-SMD 1,5/ 4-H-3,5 R44"
+			(at 83.82 108.966 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "7.85"
+			(at 105.41 515.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "651-1824543 "
+			(at 105.41 615.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/en/ProductDetail/Phoenix-Contact/1824543?qs=GaJ26EWJkZQ%252BT6XS11%252BqCA%3D%3D"
+			(at 105.41 715.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Phoenix Contact"
+			(at 105.41 815.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "1824543"
+			(at 105.41 915.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "645e309c-fc0b-49a3-b159-251c22669bdd")
+		)
+		(pin "4"
+			(uuid "eb3b3d63-ff12-4e42-b7dd-a1f8ace92d1e")
+		)
+		(pin "1"
+			(uuid "67e779c5-98d4-4e55-8eec-5b6a49c832c1")
+		)
+		(pin "2"
+			(uuid "769cf512-60f3-4d66-9f92-782e3414f6b7")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "J7")
 					(unit 1)
 				)
 			)
