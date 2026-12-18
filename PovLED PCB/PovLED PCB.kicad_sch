@@ -5694,20 +5694,12 @@
 		(uuid "0564ce2b-0d05-48cd-a61b-0253ec88ddb8")
 	)
 	(no_connect
-		(at 142.24 135.89)
-		(uuid "2efcfdfa-d96d-4077-a06d-e67f3384faaa")
-	)
-	(no_connect
 		(at 142.24 105.41)
 		(uuid "46c2e1d6-878d-4222-9efc-7d062f0f08e5")
 	)
 	(no_connect
 		(at 142.24 115.57)
 		(uuid "53bcc4ba-e977-4b0b-98bf-5399638f103d")
-	)
-	(no_connect
-		(at 142.24 133.35)
-		(uuid "5822d4ad-c176-46ae-a7a9-b6a09d4ae8d2")
 	)
 	(no_connect
 		(at 111.76 102.87)
@@ -6793,6 +6785,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 135.89) (xy 142.24 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63d273e9-bc90-4702-9ad3-62781d204be5")
+	)
+	(wire
+		(pts
 			(xy 90.17 41.91) (xy 88.9 41.91)
 		)
 		(stroke
@@ -7670,6 +7672,16 @@
 			(type default)
 		)
 		(uuid "a92f632f-deeb-41f9-a775-02a78c1ba6d3")
+	)
+	(wire
+		(pts
+			(xy 143.51 133.35) (xy 142.24 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a94b5d7f-8566-4264-ab02-bc8dadc85abc")
 	)
 	(wire
 		(pts
@@ -8869,6 +8881,28 @@
 			)
 		)
 	)
+	(global_label "LED_CLK"
+		(shape input)
+		(at 233.68 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "20eebe2e-125f-4918-93fa-9c839b013582")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 222.712 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "Image_PB"
 		(shape input)
 		(at 38.1 115.57 180)
@@ -9377,22 +9411,22 @@
 	)
 	(global_label "LED_CLK"
 		(shape input)
-		(at 233.68 39.37 180)
+		(at 143.51 133.35 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "84452ee0-f4e9-40fd-a16e-cf743f0ed481")
+		(uuid "883363d8-d197-4399-b273-afa5e2c8abf8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 222.712 39.37 0)
+			(at 154.478 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -9591,6 +9625,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "LED_DATA"
+		(shape input)
+		(at 143.51 135.89 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ae604bbb-4cd1-478c-9e40-8e03b520716d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 155.3247 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
