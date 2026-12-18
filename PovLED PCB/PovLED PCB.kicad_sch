@@ -5356,6 +5356,12 @@
 		(uuid "25e60c22-bd41-4424-9129-695f068dafd4")
 	)
 	(junction
+		(at 250.19 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "271faf86-4c40-43ac-912f-290700d96775")
+	)
+	(junction
 		(at 165.1 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5456,12 +5462,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7359ddf7-9282-43f3-a93a-d5c75b95d065")
-	)
-	(junction
-		(at 243.84 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "785d16b4-49ee-4b50-b998-2fbd24a80638")
 	)
 	(junction
 		(at 165.1 52.07)
@@ -5684,6 +5684,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fb28abf6-15ab-4afe-8df4-ae0259f6e42b")
+	)
+	(junction
+		(at 242.57 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fce89568-6190-4e9c-8fe4-71b6e279d694")
 	)
 	(no_connect
 		(at 142.24 107.95)
@@ -6115,6 +6121,16 @@
 	)
 	(wire
 		(pts
+			(xy 259.08 22.86) (xy 259.08 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ca803c0-7b31-4e1f-8bca-b1aff939856c")
+	)
+	(wire
+		(pts
 			(xy 186.69 147.32) (xy 186.69 146.05)
 		)
 		(stroke
@@ -6392,16 +6408,6 @@
 			(type default)
 		)
 		(uuid "396d3842-acf9-453e-85c3-13704eeeddde")
-	)
-	(wire
-		(pts
-			(xy 248.92 22.86) (xy 247.65 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39a80e0a-36ce-4240-8f39-cbb2e1053353")
 	)
 	(wire
 		(pts
@@ -6685,7 +6691,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 21.59) (xy 243.84 22.86)
+			(xy 242.57 21.59) (xy 242.57 22.86)
 		)
 		(stroke
 			(width 0)
@@ -6855,7 +6861,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 22.86) (xy 243.84 22.86)
+			(xy 234.95 22.86) (xy 242.57 22.86)
 		)
 		(stroke
 			(width 0)
@@ -7012,6 +7018,16 @@
 			(type default)
 		)
 		(uuid "754bef83-3db7-4bf3-824b-8e75963eb543")
+	)
+	(wire
+		(pts
+			(xy 250.19 22.86) (xy 252.73 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7569f676-e6b7-4625-9617-1fb1732854bd")
 	)
 	(wire
 		(pts
@@ -7385,16 +7401,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 21.59) (xy 242.57 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f0d30dc-e6a3-416b-b5e9-bb29a457a7bb")
-	)
-	(wire
-		(pts
 			(xy 224.79 92.71) (xy 224.79 86.36)
 		)
 		(stroke
@@ -7595,6 +7601,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 22.86) (xy 243.84 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4a39a4d-3e96-45c8-b38d-7a36d45187c0")
+	)
+	(wire
+		(pts
 			(xy 256.54 44.45) (xy 257.81 44.45)
 		)
 		(stroke
@@ -7662,6 +7678,16 @@
 			(type default)
 		)
 		(uuid "a8a3f6fc-f77f-4070-8caf-ca45241017a2")
+	)
+	(wire
+		(pts
+			(xy 248.92 22.86) (xy 250.19 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9070801-837a-42fb-b449-862febdac645")
 	)
 	(wire
 		(pts
@@ -7772,6 +7798,16 @@
 			(type default)
 		)
 		(uuid "b385418c-7a8b-4ddf-aa7f-34c06cb7b2da")
+	)
+	(wire
+		(pts
+			(xy 257.81 22.86) (xy 259.08 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3c2e921-7405-4f4e-a22a-bbf73b87bd21")
 	)
 	(wire
 		(pts
@@ -8355,7 +8391,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 22.86) (xy 247.65 21.59)
+			(xy 250.19 22.86) (xy 250.19 21.59)
 		)
 		(stroke
 			(width 0)
@@ -13470,6 +13506,101 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 255.27 22.86 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c01f086-f773-4924-9377-0a5b4fc41264")
+		(property "Reference" "C12"
+			(at 255.2763 16.51 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 255.2763 19.05 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 255.27 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://mou.sr/4mFuiXz"
+			(at 255.27 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 255.27 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 255.2763 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "C0805C104J5RACTU"
+			(at 255.2763 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 255.27 22.86 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "413fe4de-c886-42e4-a9da-1cd661887f9a")
+		)
+		(pin "2"
+			(uuid "deeba1ee-2850-430e-82e4-4a59922836c0")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 165.1 45.72 0)
 		(unit 1)
@@ -16822,7 +16953,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 247.65 21.59 0)
+		(at 250.19 21.59 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16830,7 +16961,7 @@
 		(dnp no)
 		(uuid "ccd96e7f-d5c7-494c-be5c-7627c00d8ebc")
 		(property "Reference" "#PWR034"
-			(at 247.65 25.4 0)
+			(at 250.19 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16839,7 +16970,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 248.031 17.1958 0)
+			(at 250.571 17.1958 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16847,7 +16978,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 247.65 21.59 0)
+			(at 250.19 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16856,7 +16987,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 21.59 0)
+			(at 250.19 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16865,7 +16996,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 247.65 21.59 0)
+			(at 250.19 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18333,6 +18464,72 @@
 			(project "PovLED PCB"
 				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 259.08 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fecf1ac7-3f63-44df-bd53-a762f1cc7e51")
+		(property "Reference" "#PWR039"
+			(at 259.08 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 259.08 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 259.08 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6e6b3076-9fc2-44d8-80a8-63f3c0cf6c79")
+		)
+		(instances
+			(project "PovLED PCB"
+				(path "/8e534312-1f99-4769-94eb-f16b4cabe1b3"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
