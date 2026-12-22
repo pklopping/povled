@@ -2902,7 +2902,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at 3.048 7.366 0)
+			(at 8.382 -21.844 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2910,7 +2910,7 @@
 			)
 		)
 		(property "Value" "SN74AHCT125"
-			(at -1.27 0 0)
+			(at 14.224 -19.558 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2918,7 +2918,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at -1.27 0 0)
+			(at 0 -34.544 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2927,7 +2927,7 @@
 			)
 		)
 		(property "Datasheet" "https://mou.sr/4jbIY0Z"
-			(at -1.27 0 0)
+			(at 0 -38.862 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2936,7 +2936,7 @@
 			)
 		)
 		(property "Description" "Buffers & Line Drivers Quad Bus Buff Gates W/ 3 St Otpt A 595-7 A 595-74AHCT125QDRG4Q1"
-			(at -1.27 0 0)
+			(at 0.254 -36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2945,7 +2945,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
+			(at -0.254 -40.894 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2954,7 +2954,7 @@
 			)
 		)
 		(property "MPN" "SN74AHCT125QDRQ1"
-			(at 0 0 0)
+			(at -0.254 -32.512 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3215,7 +3215,7 @@
 			(pin input line
 				(at -8.89 0 0)
 				(length 2.54)
-				(name "1A"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3233,7 +3233,7 @@
 			(pin input line
 				(at -8.89 -2.54 0)
 				(length 2.54)
-				(name "1OE"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3251,7 +3251,7 @@
 			(pin input line
 				(at -8.89 -5.08 0)
 				(length 2.54)
-				(name "2A"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3269,7 +3269,7 @@
 			(pin input line
 				(at -8.89 -7.62 0)
 				(length 2.54)
-				(name "2OE"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3287,7 +3287,7 @@
 			(pin input line
 				(at -8.89 -10.16 0)
 				(length 2.54)
-				(name "3A"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3305,7 +3305,7 @@
 			(pin input line
 				(at -8.89 -12.7 0)
 				(length 2.54)
-				(name "3OE"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3323,7 +3323,7 @@
 			(pin input line
 				(at -8.89 -15.24 0)
 				(length 2.54)
-				(name "4A"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3341,7 +3341,7 @@
 			(pin input line
 				(at -8.89 -17.78 0)
 				(length 2.54)
-				(name "4OE"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3395,7 +3395,7 @@
 			(pin input line
 				(at 8.89 0 180)
 				(length 2.54)
-				(name "1Y"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3413,7 +3413,7 @@
 			(pin input line
 				(at 8.89 -5.08 180)
 				(length 2.54)
-				(name "2Y"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3431,7 +3431,7 @@
 			(pin input line
 				(at 8.89 -10.16 180)
 				(length 2.54)
-				(name "3Y"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3449,7 +3449,7 @@
 			(pin input line
 				(at 8.89 -15.24 180)
 				(length 2.54)
-				(name "4Y"
+				(name ""
 					(effects
 						(font
 							(size 1.27 1.27)
