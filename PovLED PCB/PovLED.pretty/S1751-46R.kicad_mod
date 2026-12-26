@@ -1,0 +1,101 @@
+(footprint "S1751-46R"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Test Plugs & Test Jacks EZ Boardware S17 SMT TEST TERMINAL LOOSE PIECE ")
+	(tags "Test Point")
+	(property "Reference" "REF**"
+		(at 0 5.08 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d2093eb4-c044-4b66-af06-990e09e9a7bc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TP"
+		(at 0 -5.08 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0e43147a-4565-4619-b99f-0f1fe1159ee9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://mou.sr/4k2zFPS"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f817368-4eb0-4e70-bd42-ff48d9829f2c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Test Plugs & Test Jacks EZ Boardware S17 SMT TEST TERMINAL LOOSE PIECE "
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2289c9d4-becd-41fe-8259-666ef1a52f6c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Harwin"
+		(at 0 2.54 0)
+		(layer "F.SilkS")
+		(uuid "d4d1cff6-b3cc-4ef3-bdac-8aaa4405d8f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "MPN" "S1751-46R"
+		(at 0 3.81 0)
+		(layer "F.SilkS")
+		(uuid "090a89a6-f424-4860-bf9d-5b0984452e1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2f616c40-4daa-49df-8ecb-992560482432")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 3.45 1.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "40b1dd74-06d0-499a-a0e6-89a7c4dcf528")
+	)
+	(embedded_fonts no)
+)

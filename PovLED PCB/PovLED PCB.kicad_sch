@@ -12021,7 +12021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PovLED:S1751-46R"
 			(at 146.05 96.52 0)
 			(effects
 				(font
@@ -12030,7 +12030,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mou.sr/4k2zFPS"
 			(at 146.05 96.52 0)
 			(effects
 				(font
@@ -12041,6 +12041,24 @@
 		)
 		(property "Description" "test point"
 			(at 146.05 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Harwin"
+			(at 146.05 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "S1751-46R"
+			(at 146.05 91.44 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15182,7 +15200,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PovLED:S1751-46R"
 			(at 146.05 101.6 0)
 			(effects
 				(font
@@ -15191,7 +15209,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mou.sr/4k2zFPS"
 			(at 146.05 101.6 0)
 			(effects
 				(font
@@ -15202,6 +15220,24 @@
 		)
 		(property "Description" "test point"
 			(at 146.05 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "S1751-46R"
+			(at 146.05 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Harwin"
+			(at 146.05 96.52 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19695,7 +19731,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PovLED:S1751-46R"
 			(at 146.05 106.68 0)
 			(effects
 				(font
@@ -19704,7 +19740,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://mou.sr/4k2zFPS"
 			(at 146.05 106.68 0)
 			(effects
 				(font
@@ -19715,6 +19751,24 @@
 		)
 		(property "Description" "test point"
 			(at 146.05 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "S1751-46R"
+			(at 146.05 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Harwin"
+			(at 146.05 101.6 90)
 			(effects
 				(font
 					(size 1.27 1.27)
