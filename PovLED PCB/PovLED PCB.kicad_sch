@@ -16043,7 +16043,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
+		(property "Footprint" "PovLED:ESP32-S3-WROOM-1"
 			(at 107.442 157.734 0)
 			(effects
 				(font
