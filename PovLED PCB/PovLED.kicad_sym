@@ -3356,7 +3356,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at 0 8.89 270)
 				(length 2.54)
 				(name "Vcc"
@@ -3374,7 +3374,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at 0 -26.67 90)
 				(length 2.54)
 				(name "GND"
@@ -3392,7 +3392,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 8.89 0 180)
 				(length 2.54)
 				(name ""
@@ -3410,7 +3410,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 8.89 -5.08 180)
 				(length 2.54)
 				(name ""
@@ -3428,7 +3428,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 8.89 -10.16 180)
 				(length 2.54)
 				(name ""
@@ -3446,7 +3446,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
 				(at 8.89 -15.24 180)
 				(length 2.54)
 				(name ""
