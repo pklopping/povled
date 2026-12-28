@@ -1,0 +1,134 @@
+(footprint "IHLE2525CDER3R3M5A"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Power Inductors - SMD 3.3uH 20% e-field Shield ")
+	(property "Reference" "REF**"
+		(at 0 -5.3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "731e82dc-b536-491d-9283-4491dcd46d96")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Untitled"
+		(at 0 5.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "67aa82c3-b248-4f55-8d3d-2c851491ddfb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://mou.sr/4BMjZHC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ad700b58-a71f-429e-bdd3-3d8e9af42e77")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Power Inductors - SMD 3.3uH 20% e-field Shield "
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86fce744-7f36-4507-a2ae-29ab3cd86640")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Vishay"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3f7ee76a-60e9-4c74-80ae-a6e6e3229e42")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "MPN" "IHLE2525CDER3R3M5A"
+		(at -0.1 -11 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3048d090-161f-4802-a14c-07928aec9360")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -4.607 -4.5585)
+		(end 4.607 4.558)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "45be45c6-f52f-44d2-85e0-eec1f9dddd44")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "5cf05f60-6fe5-4656-b772-111edbea09ca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 -3 180)
+		(size 3.43 2.285)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2188183807)
+		(uuid "0bb2fa84-7bec-453d-958f-d4e07090ed83")
+	)
+	(pad "2" smd roundrect
+		(at 0 3 180)
+		(size 3.43 2.285)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2188183807)
+		(uuid "9e85250f-194c-41f6-b307-2f84b2054e26")
+	)
+	(pad "3" smd roundrect
+		(at -3 0 90)
+		(size 2.285 2.39)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2188183807)
+		(uuid "0377b62e-9f55-43a9-b653-92e070dc3c7f")
+	)
+	(pad "3" smd roundrect
+		(at 3 0 90)
+		(size 2.285 2.39)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2188183807)
+		(uuid "1534887c-457c-4229-ab99-c90997cc0148")
+	)
+	(embedded_fonts no)
+)
